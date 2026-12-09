@@ -37,6 +37,8 @@ aplicando Clean Code, POO e arquitetura em camadas no dia a dia.
 prática em Java Backend: fundamentos de POO, persistência com SQL/MySQL
 e construção de APIs REST com Spring Boot.
 
+**[College Projects](https://github.com/luc4sfernandes/college-projects)** — Coleção de atividades da graduação em ADS, com projetos em C e Java. Reúne desafios sobre fundamentos de programação, estruturas de dados, orientação a objetos, concorrência e persistência com JDBC.
+
 ---
 
 ## 📊 GitHub Stats
